@@ -29,11 +29,8 @@ export function Contact() {
           <div className="card ask">
             <h3>상담, 이렇게 쉽게 시작해요</h3>
             <p>버튼 한 번이면 선생님과 바로 연결돼요.<br />아이 나이만 알려주셔도 충분해요.</p>
-            {hasKakao ? (
+            {hasKakao && (
               <a className="btn btn-kakao" href={BRANCH.kakao} target="_blank" rel="noopener noreferrer">💬 카카오톡으로 바로 상담</a>
-            ) : (
-              // 카카오 링크 미입력: src/config/branch.js 의 kakao 에 링크를 넣으면 활성화됩니다.
-              <a className="btn btn-kakao ph" aria-disabled="true" onClick={(e) => e.preventDefault()}>💬 카카오톡 상담 (링크 입력 필요)</a>
             )}
             <a className="btn btn-ghost" href={telHref}>📞 전화로 상담</a>
             <small className="note" style={{ margin: 0 }}>주말 상담은 미리 상담 예약을 남겨 주세요.</small>
